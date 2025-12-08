@@ -1,0 +1,281 @@
+{
+  "params": {
+    "information": {
+      "label": "Deprecated - Information",
+      "deprecated": "This field should now be broken out into the new fields. "
+    },
+    "PurchasePrice": {
+      "aliases": ["buy", "PriceToBuy"],
+      "label": "General - Purchase Price",
+      "description": "The price to purchase an item in a store.",
+      "example": "10,000",
+      "type": "number"
+    },
+    "ItemType": {
+      "label": "General - Item Type",
+      "description": "Main item type (e.g. Weapon, Armor, Food, Tool, Material, Consumable).",
+      "type": "string",
+      "suggestedvalues": [
+        "Tool",
+        "Weapon",
+        "Armour",
+        "Food",
+        "Resource",
+        "Collectable",
+        "Potion",
+        "Ingredient"
+      ]
+    },
+    "FoodType": {
+      "label": "Food - Type",
+      "description": "Subtype of food (only used when ItemType = Food).",
+      "type": "string",
+      "suggestedvalues": ["Fish", "Meat", "Other"]
+    },
+    "UsedIn": {
+      "label": "General - Used In",
+      "description": "What skills is this item used in?",
+      "type": "string",
+      "suggestedvalues": [
+        "Hit Points",
+        "Attack",
+        "Strength",
+        "Defence",
+        "Range",
+        "Magic",
+        "Devotion",
+        "Beast Mastery",
+        "Dexterity",
+        "Foraging",
+        "Herbology",
+        "Crafting",
+        "Bow Crafting",
+        "Imbuing",
+        "Thieving",
+        "Soul Binding",
+        "Mining",
+        "Smithing",
+        "Fishing",
+        "Cooking",
+        "Woodcutting",
+        "Firemaking",
+        "Tracking",
+        "Homesteading"
+      ]
+    },
+    "SellPrice": {
+      "aliases": ["sell", "ItemValue", "SellValue"],
+      "label": "General - Sell Price",
+      "description": "The price this item will sell for in a store.",
+      "example": "100",
+      "type": "number",
+      "suggested": true
+    },
+    "WeaponType": {
+      "label": "Weapon - Type",
+      "description": "Subtype of weapon (only used when ItemType = Weapon).",
+      "type": "string",
+      "suggestedvalues": ["Melee", "Magic", "Range"]
+    },
+    "ArmourType": {
+      "label": "Amour - Type",
+      "description": "Subtype of armour (only used when ItemType = Armour).",
+      "type": "string",
+      "suggestedvalues": ["Melee", "Magic", "Range"]
+    },
+    "ResourceType": {
+      "label": "Resource - Type",
+      "description": "Subtype of resource(only used when ItemType = Resource).",
+      "type": "string",
+      "suggestedvalues": ["Log", "Ore", "Seed"]
+    },
+    "RequiredLevel": {
+      "label": "General - Required Level",
+      "description": "The level required to equip, or use this item.",
+      "example": "100",
+      "type": "number",
+      "aliases": ["LevelToUse", "Level", "level"]
+    },
+    "Source": {
+      "aliases": ["source"],
+      "label": "General - Source",
+      "description": "Specify how this item is obtained.",
+      "example": "[[Smithing]]",
+      "type": "string",
+      "suggested": true
+    },
+    "Image": {
+      "aliases": ["image"],
+      "label": "General - Image",
+      "description": "The icon image of the item in the game. This should be a transparent background.",
+      "type": "wiki-file-name",
+      "suggested": true
+    },
+    "RequiredSkill": {
+      "label": "General - Required Skill",
+      "description": "Define what skill is required to use this item.",
+      "type": "string",
+      "suggestedvalues": [
+        "Hit Points",
+        "Attack",
+        "Strength",
+        "Defence",
+        "Range",
+        "Magic",
+        "Devotion",
+        "Beast Mastery",
+        "Dexterity",
+        "Foraging",
+        "Herbology",
+        "Crafting",
+        "Bow Crafting",
+        "Imbuing",
+        "Thieving",
+        "Soul Binding",
+        "Mining",
+        "Smithing",
+        "Fishing",
+        "Cooking",
+        "Woodcutting",
+        "Firemaking",
+        "Tracking",
+        "Homesteading"
+      ],
+      "aliases": ["LevelToCreate", "LevelToHarvest"]
+    },
+    "Damage": {
+      "label": "Weapon - Damage",
+      "description": "The damage dealt by this weapon",
+      "example": "5",
+      "type": "number"
+    },
+    "Accuracy": {
+      "label": "Weapon - Accuracy",
+      "description": "The accuracy of the weapon.",
+      "example": "5.0",
+      "type": "number"
+    },
+    "ToolType": {
+      "label": "Tool - Type",
+      "description": "Subtype of tool (only used when ItemType = Tool).",
+      "type": "string",
+      "suggestedvalues": ["Axe", "Pickaxe", "Rod", "Lens"]
+    },
+    "Progress": {
+      "label": "Tool - Progress",
+      "description": "The progress made per usage of this tool.",
+      "example": "70",
+      "type": "number",
+      "aliases": ["itemProgress", "ItemProgress"]
+    },
+    "PotionEffect": {
+      "label": "Potion - Effect",
+      "description": "The effect of the potion upon use.",
+      "type": "string"
+    },
+    "HealAmount": {
+      "label": "Food - Heal Amount",
+      "description": "How much health does this item restore upon use.",
+      "example": "90",
+      "type": "number"
+    },
+    "PotionDuration": {
+      "label": "Potion - Duration",
+      "description": "The duration of the potion upon use.",
+      "example": "60",
+      "type": "number"
+    },
+    "Title": {
+      "aliases": ["title", "name", "Name"],
+      "label": "General - Title",
+      "description": "The name of this item in the game.",
+      "type": "string",
+      "required": true
+    },
+    "IsInCompendium": {
+      "label": "General - Include in Item Compendium",
+      "description": "Should this item render in the Item Compendium?",
+      "type": "boolean",
+      "suggestedvalues": ["True", "False"]
+    },
+    "GameVersion": {
+      "label": "General -  Game Version",
+      "description": "What game version was this item added in?",
+      "example": "0.2.7.3",
+      "type": "string"
+    },
+    "EffectType": {
+      "label": "Potion - Effect Type",
+      "description": "What kind of bonus does this potion apply",
+      "type": "string",
+      "suggestedvalues": [
+        "Progress",
+        "Accuracy",
+        "Increased By",
+        "Reduced By",
+        "XP Increase"
+      ]
+    },
+    "AffectedSkill": {
+      "label": "Potion - Affected Skill",
+      "description": "What attribute does this item affect.",
+      "type": "string",
+      "suggestedvalues": [
+        "Hit Points",
+        "Attack",
+        "Strength",
+        "Defence",
+        "Range",
+        "Magic",
+        "Devotion",
+        "Beast Mastery",
+        "Dexterity",
+        "Foraging",
+        "Herbology",
+        "Crafting",
+        "Bow Crafting",
+        "Imbuing",
+        "Thieving",
+        "Soul Binding",
+        "Mining",
+        "Smithing",
+        "Fishing",
+        "Cooking",
+        "Woodcutting",
+        "Firemaking",
+        "Tracking",
+        "Homesteading",
+        "Move Speed"
+      ]
+    }
+  },
+  "format": "block",
+  "paramOrder": [
+    "Title",
+    "ItemType",
+    "Image",
+    "PurchasePrice",
+    "SellPrice",
+    "UsedIn",
+    "Source",
+    "RequiredLevel",
+    "RequiredSkill",
+    "IsInCompendium",
+    "GameVersion",
+    "ArmourType",
+    "FoodType",
+    "WeaponType",
+    "Damage",
+    "Accuracy",
+    "ResourceType",
+    "ToolType",
+    "Progress",
+    "PotionDuration",
+    "EffectType",
+    "PotionEffect",
+    "AffectedSkill",
+    "HealAmount",
+    "information"
+  ],
+  "description": "This is used to define all the attributes of an item within the game. It handles storing, and rendering of the data."
+}

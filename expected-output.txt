@@ -1,0 +1,9 @@
+{{Item
+| Title = Adamantite Axe
+| ItemType = Tool
+| Image = [[File:Adamantite Axe.png]]
+| SellPrice = 235
+| Source = Smithing
+| PurchasePrice = 16,000
+| ItemProgress = 35
+}}

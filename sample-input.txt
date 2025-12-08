@@ -1,0 +1,11 @@
+{{Item
+| title = Adamantite Axe
+| ItemType = Tool
+| image = [[File:Adamantite Axe.png]]
+| sell = 235
+| source = [[Smithing]]
+| buy = 16,000
+| information = Used In [[Woodcutting]]
+| stats = Progress: 35
+| ItemProgress = 35
+}}
